@@ -1,0 +1,28 @@
+{
+  "name": "nightshift-crew",
+  "version": "1.0.0",
+  "description": "Autonomous overnight tech-debt and quality-gate agent crew built with Tirion and Omega for WeMakeDevs Night Shift.",
+  "main": "src/index.mjs",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.mjs",
+    "resume": "node src/index.mjs --resume",
+    "night-shift": "node src/scheduler.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "test:crash": "node src/crash-test.mjs"
+  },
+  "keywords": [
+    "omega",
+    "tirion",
+    "sonarqube",
+    "night-shift",
+    "agents"
+  ],
+  "author": "Shiva7147",
+  "license": "MIT",
+  "dependencies": {
+    "@future-agi/omega-core": "^1.4.2",
+    "@future-agi/omega-memory": "^1.4.2",
+    "@future-agi/omega-sdk": "^1.4.2"
+  }
+}

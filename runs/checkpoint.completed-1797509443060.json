@@ -1,0 +1,455 @@
+{
+  "workflowRunId": "workflow_run_23e8a1a1-3e5d-4f52-867b-b3c69db68d05",
+  "checkpoint": {
+    "id": "workflow_checkpoint_babda4e1-46a9-4fd8-bb3f-94d8f2096259",
+    "phase": "finished",
+    "superstep": 7,
+    "createdAt": "2026-12-17T12:10:43.053Z",
+    "completedNodeIds": [
+      "input",
+      "scan",
+      "plan",
+      "fix",
+      "verify",
+      "summarize",
+      "report",
+      "final"
+    ],
+    "scheduledNodeIds": [
+      "input",
+      "scan",
+      "plan",
+      "fix",
+      "verify",
+      "summarize",
+      "report",
+      "final"
+    ],
+    "matchedEdgeIds": [
+      "input-scan",
+      "scan-plan",
+      "plan-fix",
+      "fix-verify",
+      "verify-summarize",
+      "summarize-report",
+      "report-final"
+    ],
+    "nextNodeIds": [],
+    "state": {
+      "input": {
+        "repoPath": "D:\\nightshift-crew\\sample-target"
+      },
+      "nodes": {
+        "input": {
+          "repoPath": "D:\\nightshift-crew\\sample-target"
+        },
+        "scan": {
+          "id": "tool_call_4e39549c-9181-4301-9f70-d5a44ff27173",
+          "name": "scan_sonarqube_and_repo",
+          "ok": true,
+          "content": {
+            "source": "local-static-scan",
+            "issueCount": 3,
+            "issues": [
+              {
+                "key": "local-src/pricing.mjs-15-eq",
+                "rule": "javascript:S1440",
+                "severity": "MAJOR",
+                "file": "src/pricing.mjs",
+                "line": 15,
+                "message": "Use strict equality '===' instead of '=='."
+              },
+              {
+                "key": "local-src/pricing.mjs-17-eq",
+                "rule": "javascript:S1440",
+                "severity": "MAJOR",
+                "file": "src/pricing.mjs",
+                "line": 17,
+                "message": "Use strict equality '===' instead of '=='."
+              },
+              {
+                "key": "local-src/pricing.mjs-21-unused",
+                "rule": "javascript:S1481",
+                "severity": "MINOR",
+                "file": "src/pricing.mjs",
+                "line": 21,
+                "message": "Remove unused local variable."
+              }
+            ],
+            "testsPassing": true
+          },
+          "metadata": {
+            "durationMs": 892
+          }
+        },
+        "plan": {
+          "id": "run_0e741434-d293-4f09-8d48-bfc631a29671",
+          "agentId": "nightshift-planner",
+          "sessionId": "session_69983343-4d47-47a2-b8ef-ef445e95a0c5",
+          "traceId": "trace_40a2e80a-00ac-40ec-89ae-c407b6761be8",
+          "content": "Fix the reported code quality issues safely without breaking existing tests. Use strict equality (===), remove unused variables, and keep changes minimal. Context: Scanned local-static-scan: found 3 issue(s), testsPassing=true. Issues: [{\"key\":\"local-src/pricing.mjs-15-eq\",\"rule\":\"javascript:S1440\",\"severity\":\"MAJOR\",\"file\":\"src/pricing.mjs\",\"line\":15,\"message\":\"Use strict equality '===' instead of '=='.\"},{\"key\":\"local-src/pricing.mjs-17-eq\",\"rule\":\"javascrip",
+          "toolResults": [],
+          "learningItems": 0,
+          "memoriesWritten": 0
+        },
+        "fix": {
+          "id": "tool_call_175fec87-5d0d-4dc4-baec-a856805dd765",
+          "name": "apply_fix_with_tirion",
+          "ok": true,
+          "content": {
+            "mode": "tirion-attempted",
+            "applied": false,
+            "status": "failed",
+            "summary": "Tirion exited with status=failed: error: no provider is configured\n  cause: choose primary credentials in this Provider profile's Authentication settings\n  next: store a key with `tirion auth set <provider>`, or select the variable that holds it in the profile's authentication.primary\n"
+          },
+          "metadata": {
+            "durationMs": 1245
+          }
+        },
+        "verify": {
+          "id": "tool_call_f91782a7-7060-44eb-a0ca-5aae2c85bf88",
+          "name": "verify_quality_and_tests",
+          "ok": true,
+          "content": {
+            "passed": true,
+            "testsPassed": true,
+            "qualityGate": "not-configured",
+            "remainingIssues": 3
+          },
+          "metadata": {
+            "durationMs": 978
+          }
+        },
+        "summarize": {
+          "id": "run_29dd719b-66b0-43ef-be6c-ffdba62aacf0",
+          "agentId": "nightshift-reporter",
+          "sessionId": "session_087621df-c339-4b51-b3e3-1718ff8793e2",
+          "traceId": "trace_fa47116a-6db9-499d-94ed-25edd4d5a040",
+          "content": "Overnight Night Shift cycle completed.\n\nDetails:\nSource: local-static-scan; Scanned issues: 3; Tirion status: tirion-attempted (Tirion exited with status=failed: error: no provider is configured\n  cause: choose primary credentials in this Provider profile's Authentication settings\n  next: store a key with `tirion auth set <provider>`, or select the variable that holds it in the profile's authentication.primary\n); Tests passed: true; Quality gate: not-configured; Remaining issues: 3.",
+          "toolResults": [],
+          "learningItems": 0,
+          "memoriesWritten": 0
+        },
+        "report": {
+          "id": "tool_call_970dc73c-2657-4d87-8276-92d937b6945b",
+          "name": "write_morning_report",
+          "ok": true,
+          "content": {
+            "mdPath": "D:\\nightshift-crew\\runs\\morning-report.md",
+            "htmlPath": "D:\\nightshift-crew\\runs\\morning-report.html"
+          },
+          "metadata": {
+            "durationMs": 4
+          }
+        },
+        "final": {
+          "mdPath": "D:\\nightshift-crew\\runs\\morning-report.md",
+          "htmlPath": "D:\\nightshift-crew\\runs\\morning-report.html"
+        }
+      },
+      "steps": [
+        {
+          "nodeId": "input",
+          "kind": "input",
+          "status": "succeeded",
+          "superstep": 0,
+          "startedAt": "2026-12-17T12:10:39.796Z",
+          "endedAt": "2026-12-17T12:10:39.801Z",
+          "input": {
+            "repoPath": "D:\\nightshift-crew\\sample-target"
+          },
+          "output": {
+            "repoPath": "D:\\nightshift-crew\\sample-target"
+          }
+        },
+        {
+          "nodeId": "scan",
+          "kind": "tool",
+          "status": "succeeded",
+          "superstep": 1,
+          "startedAt": "2026-12-17T12:10:39.810Z",
+          "endedAt": "2026-12-17T12:10:40.707Z",
+          "input": {
+            "repoPath": "D:\\nightshift-crew\\sample-target"
+          },
+          "output": {
+            "id": "tool_call_4e39549c-9181-4301-9f70-d5a44ff27173",
+            "name": "scan_sonarqube_and_repo",
+            "ok": true,
+            "content": {
+              "source": "local-static-scan",
+              "issueCount": 3,
+              "issues": [
+                {
+                  "key": "local-src/pricing.mjs-15-eq",
+                  "rule": "javascript:S1440",
+                  "severity": "MAJOR",
+                  "file": "src/pricing.mjs",
+                  "line": 15,
+                  "message": "Use strict equality '===' instead of '=='."
+                },
+                {
+                  "key": "local-src/pricing.mjs-17-eq",
+                  "rule": "javascript:S1440",
+                  "severity": "MAJOR",
+                  "file": "src/pricing.mjs",
+                  "line": 17,
+                  "message": "Use strict equality '===' instead of '=='."
+                },
+                {
+                  "key": "local-src/pricing.mjs-21-unused",
+                  "rule": "javascript:S1481",
+                  "severity": "MINOR",
+                  "file": "src/pricing.mjs",
+                  "line": 21,
+                  "message": "Remove unused local variable."
+                }
+              ],
+              "testsPassing": true
+            },
+            "metadata": {
+              "durationMs": 892
+            }
+          },
+          "toolResult": {
+            "id": "tool_call_4e39549c-9181-4301-9f70-d5a44ff27173",
+            "name": "scan_sonarqube_and_repo",
+            "ok": true,
+            "content": {
+              "source": "local-static-scan",
+              "issueCount": 3,
+              "issues": [
+                {
+                  "key": "local-src/pricing.mjs-15-eq",
+                  "rule": "javascript:S1440",
+                  "severity": "MAJOR",
+                  "file": "src/pricing.mjs",
+                  "line": 15,
+                  "message": "Use strict equality '===' instead of '=='."
+                },
+                {
+                  "key": "local-src/pricing.mjs-17-eq",
+                  "rule": "javascript:S1440",
+                  "severity": "MAJOR",
+                  "file": "src/pricing.mjs",
+                  "line": 17,
+                  "message": "Use strict equality '===' instead of '=='."
+                },
+                {
+                  "key": "local-src/pricing.mjs-21-unused",
+                  "rule": "javascript:S1481",
+                  "severity": "MINOR",
+                  "file": "src/pricing.mjs",
+                  "line": 21,
+                  "message": "Remove unused local variable."
+                }
+              ],
+              "testsPassing": true
+            },
+            "metadata": {
+              "durationMs": 892
+            }
+          },
+          "attempts": 1
+        },
+        {
+          "nodeId": "plan",
+          "kind": "agent",
+          "status": "succeeded",
+          "superstep": 2,
+          "startedAt": "2026-12-17T12:10:40.713Z",
+          "endedAt": "2026-12-17T12:10:40.785Z",
+          "input": "Scanned local-static-scan: found 3 issue(s), testsPassing=true. Issues: [{\"key\":\"local-src/pricing.mjs-15-eq\",\"rule\":\"javascript:S1440\",\"severity\":\"MAJOR\",\"file\":\"src/pricing.mjs\",\"line\":15,\"message\":\"Use strict equality '===' instead of '=='.\"},{\"key\":\"local-src/pricing.mjs-17-eq\",\"rule\":\"javascript:S1440\",\"severity\":\"MAJOR\",\"file\":\"src/pricing.mjs\",\"line\":17,\"message\":\"Use strict equality '===' instead of '=='.\"},{\"key\":\"local-src/pricing.mjs-21-unused\",\"rule\":\"javascript:S1481\",\"severity\":\"MINOR\",\"file\":\"src/pricing.mjs\",\"line\":21,\"message\":\"Remove unused local variable.\"}]",
+          "output": {
+            "id": "run_0e741434-d293-4f09-8d48-bfc631a29671",
+            "agentId": "nightshift-planner",
+            "sessionId": "session_69983343-4d47-47a2-b8ef-ef445e95a0c5",
+            "traceId": "trace_40a2e80a-00ac-40ec-89ae-c407b6761be8",
+            "content": "Fix the reported code quality issues safely without breaking existing tests. Use strict equality (===), remove unused variables, and keep changes minimal. Context: Scanned local-static-scan: found 3 issue(s), testsPassing=true. Issues: [{\"key\":\"local-src/pricing.mjs-15-eq\",\"rule\":\"javascript:S1440\",\"severity\":\"MAJOR\",\"file\":\"src/pricing.mjs\",\"line\":15,\"message\":\"Use strict equality '===' instead of '=='.\"},{\"key\":\"local-src/pricing.mjs-17-eq\",\"rule\":\"javascrip",
+            "toolResults": [],
+            "learningItems": 0,
+            "memoriesWritten": 0
+          },
+          "runtimeRunId": "run_0e741434-d293-4f09-8d48-bfc631a29671",
+          "runtimeTraceId": "trace_40a2e80a-00ac-40ec-89ae-c407b6761be8"
+        },
+        {
+          "nodeId": "fix",
+          "kind": "tool",
+          "status": "succeeded",
+          "superstep": 3,
+          "startedAt": "2026-12-17T12:10:40.790Z",
+          "endedAt": "2026-12-17T12:10:42.036Z",
+          "input": {
+            "id": "run_0e741434-d293-4f09-8d48-bfc631a29671",
+            "agentId": "nightshift-planner",
+            "sessionId": "session_69983343-4d47-47a2-b8ef-ef445e95a0c5",
+            "traceId": "trace_40a2e80a-00ac-40ec-89ae-c407b6761be8",
+            "content": "Fix the reported code quality issues safely without breaking existing tests. Use strict equality (===), remove unused variables, and keep changes minimal. Context: Scanned local-static-scan: found 3 issue(s), testsPassing=true. Issues: [{\"key\":\"local-src/pricing.mjs-15-eq\",\"rule\":\"javascript:S1440\",\"severity\":\"MAJOR\",\"file\":\"src/pricing.mjs\",\"line\":15,\"message\":\"Use strict equality '===' instead of '=='.\"},{\"key\":\"local-src/pricing.mjs-17-eq\",\"rule\":\"javascrip",
+            "toolResults": [],
+            "learningItems": 0,
+            "memoriesWritten": 0
+          },
+          "output": {
+            "id": "tool_call_175fec87-5d0d-4dc4-baec-a856805dd765",
+            "name": "apply_fix_with_tirion",
+            "ok": true,
+            "content": {
+              "mode": "tirion-attempted",
+              "applied": false,
+              "status": "failed",
+              "summary": "Tirion exited with status=failed: error: no provider is configured\n  cause: choose primary credentials in this Provider profile's Authentication settings\n  next: store a key with `tirion auth set <provider>`, or select the variable that holds it in the profile's authentication.primary\n"
+            },
+            "metadata": {
+              "durationMs": 1245
+            }
+          },
+          "toolResult": {
+            "id": "tool_call_175fec87-5d0d-4dc4-baec-a856805dd765",
+            "name": "apply_fix_with_tirion",
+            "ok": true,
+            "content": {
+              "mode": "tirion-attempted",
+              "applied": false,
+              "status": "failed",
+              "summary": "Tirion exited with status=failed: error: no provider is configured\n  cause: choose primary credentials in this Provider profile's Authentication settings\n  next: store a key with `tirion auth set <provider>`, or select the variable that holds it in the profile's authentication.primary\n"
+            },
+            "metadata": {
+              "durationMs": 1245
+            }
+          }
+        },
+        {
+          "nodeId": "verify",
+          "kind": "tool",
+          "status": "succeeded",
+          "superstep": 4,
+          "startedAt": "2026-12-17T12:10:42.041Z",
+          "endedAt": "2026-12-17T12:10:43.020Z",
+          "input": {
+            "id": "tool_call_175fec87-5d0d-4dc4-baec-a856805dd765",
+            "name": "apply_fix_with_tirion",
+            "ok": true,
+            "content": {
+              "mode": "tirion-attempted",
+              "applied": false,
+              "status": "failed",
+              "summary": "Tirion exited with status=failed: error: no provider is configured\n  cause: choose primary credentials in this Provider profile's Authentication settings\n  next: store a key with `tirion auth set <provider>`, or select the variable that holds it in the profile's authentication.primary\n"
+            },
+            "metadata": {
+              "durationMs": 1245
+            }
+          },
+          "output": {
+            "id": "tool_call_f91782a7-7060-44eb-a0ca-5aae2c85bf88",
+            "name": "verify_quality_and_tests",
+            "ok": true,
+            "content": {
+              "passed": true,
+              "testsPassed": true,
+              "qualityGate": "not-configured",
+              "remainingIssues": 3
+            },
+            "metadata": {
+              "durationMs": 978
+            }
+          },
+          "toolResult": {
+            "id": "tool_call_f91782a7-7060-44eb-a0ca-5aae2c85bf88",
+            "name": "verify_quality_and_tests",
+            "ok": true,
+            "content": {
+              "passed": true,
+              "testsPassed": true,
+              "qualityGate": "not-configured",
+              "remainingIssues": 3
+            },
+            "metadata": {
+              "durationMs": 978
+            }
+          }
+        },
+        {
+          "nodeId": "summarize",
+          "kind": "agent",
+          "status": "succeeded",
+          "superstep": 5,
+          "startedAt": "2026-12-17T12:10:43.026Z",
+          "endedAt": "2026-12-17T12:10:43.032Z",
+          "input": "Source: local-static-scan; Scanned issues: 3; Tirion status: tirion-attempted (Tirion exited with status=failed: error: no provider is configured\n  cause: choose primary credentials in this Provider profile's Authentication settings\n  next: store a key with `tirion auth set <provider>`, or select the variable that holds it in the profile's authentication.primary\n); Tests passed: true; Quality gate: not-configured; Remaining issues: 3.",
+          "output": {
+            "id": "run_29dd719b-66b0-43ef-be6c-ffdba62aacf0",
+            "agentId": "nightshift-reporter",
+            "sessionId": "session_087621df-c339-4b51-b3e3-1718ff8793e2",
+            "traceId": "trace_fa47116a-6db9-499d-94ed-25edd4d5a040",
+            "content": "Overnight Night Shift cycle completed.\n\nDetails:\nSource: local-static-scan; Scanned issues: 3; Tirion status: tirion-attempted (Tirion exited with status=failed: error: no provider is configured\n  cause: choose primary credentials in this Provider profile's Authentication settings\n  next: store a key with `tirion auth set <provider>`, or select the variable that holds it in the profile's authentication.primary\n); Tests passed: true; Quality gate: not-configured; Remaining issues: 3.",
+            "toolResults": [],
+            "learningItems": 0,
+            "memoriesWritten": 0
+          },
+          "runtimeRunId": "run_29dd719b-66b0-43ef-be6c-ffdba62aacf0",
+          "runtimeTraceId": "trace_fa47116a-6db9-499d-94ed-25edd4d5a040"
+        },
+        {
+          "nodeId": "report",
+          "kind": "tool",
+          "status": "succeeded",
+          "superstep": 6,
+          "startedAt": "2026-12-17T12:10:43.037Z",
+          "endedAt": "2026-12-17T12:10:43.042Z",
+          "input": {
+            "id": "run_29dd719b-66b0-43ef-be6c-ffdba62aacf0",
+            "agentId": "nightshift-reporter",
+            "sessionId": "session_087621df-c339-4b51-b3e3-1718ff8793e2",
+            "traceId": "trace_fa47116a-6db9-499d-94ed-25edd4d5a040",
+            "content": "Overnight Night Shift cycle completed.\n\nDetails:\nSource: local-static-scan; Scanned issues: 3; Tirion status: tirion-attempted (Tirion exited with status=failed: error: no provider is configured\n  cause: choose primary credentials in this Provider profile's Authentication settings\n  next: store a key with `tirion auth set <provider>`, or select the variable that holds it in the profile's authentication.primary\n); Tests passed: true; Quality gate: not-configured; Remaining issues: 3.",
+            "toolResults": [],
+            "learningItems": 0,
+            "memoriesWritten": 0
+          },
+          "output": {
+            "id": "tool_call_970dc73c-2657-4d87-8276-92d937b6945b",
+            "name": "write_morning_report",
+            "ok": true,
+            "content": {
+              "mdPath": "D:\\nightshift-crew\\runs\\morning-report.md",
+              "htmlPath": "D:\\nightshift-crew\\runs\\morning-report.html"
+            },
+            "metadata": {
+              "durationMs": 4
+            }
+          },
+          "toolResult": {
+            "id": "tool_call_970dc73c-2657-4d87-8276-92d937b6945b",
+            "name": "write_morning_report",
+            "ok": true,
+            "content": {
+              "mdPath": "D:\\nightshift-crew\\runs\\morning-report.md",
+              "htmlPath": "D:\\nightshift-crew\\runs\\morning-report.html"
+            },
+            "metadata": {
+              "durationMs": 4
+            }
+          }
+        },
+        {
+          "nodeId": "final",
+          "kind": "output",
+          "status": "succeeded",
+          "superstep": 7,
+          "startedAt": "2026-12-17T12:10:43.046Z",
+          "endedAt": "2026-12-17T12:10:43.047Z",
+          "input": {
+            "mdPath": "D:\\nightshift-crew\\runs\\morning-report.md",
+            "htmlPath": "D:\\nightshift-crew\\runs\\morning-report.html"
+          },
+          "output": {
+            "mdPath": "D:\\nightshift-crew\\runs\\morning-report.md",
+            "htmlPath": "D:\\nightshift-crew\\runs\\morning-report.html"
+          }
+        }
+      ]
+    },
+    "graphFingerprint": "3864366cb7768f99faa42660953bfae09951d548c9d3744ed98104f498df939a"
+  }
+}
