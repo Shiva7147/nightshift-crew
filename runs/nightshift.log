@@ -1,0 +1,494 @@
+[2026-12-17T12:10:39.784Z] [orchestrator] Starting new Night Shift cycle {"targetRepo":"D:\\nightshift-crew\\sample-target"}
+[2026-12-17T12:10:39.808Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":0,"next":["scan"]}
+[2026-12-17T12:10:39.815Z] [scanner] Starting SonarQube & repository scan {"targetRepo":"D:\\nightshift-crew\\sample-target"}
+[2026-12-17T12:10:40.706Z] [scanner] Scan complete {"source":"local-static-scan","issueCount":3,"testsPassing":true}
+[2026-12-17T12:10:40.712Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":1,"next":["plan"]}
+[2026-12-17T12:10:40.789Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":2,"next":["fix"]}
+[2026-12-17T12:10:40.791Z] [fixer] Preparing Tirion subagent execution {"issueCount":3,"simulateHang":false}
+[2026-12-17T12:10:42.034Z] [fixer] Tirion execution finished {"status":"failed"}
+[2026-12-17T12:10:42.040Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":3,"next":["verify"]}
+[2026-12-17T12:10:42.043Z] [verifier] Running verification suite {"applied":false}
+[2026-12-17T12:10:43.019Z] [verifier] Verification complete {"testsPassed":true,"qualityGate":"not-configured","remainingIssues":3}
+[2026-12-17T12:10:43.025Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":4,"next":["summarize"]}
+[2026-12-17T12:10:43.036Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":5,"next":["report"]}
+[2026-12-17T12:10:43.041Z] [reporter] Morning report written {"mdPath":"D:\\nightshift-crew\\runs\\morning-report.md","htmlPath":"D:\\nightshift-crew\\runs\\morning-report.html"}
+[2026-12-17T12:10:43.045Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":6,"next":["final"]}
+[2026-12-17T12:10:43.051Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":7,"next":[]}
+[2026-12-17T12:10:43.057Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":7,"next":[]}
+[2026-12-17T12:10:43.062Z] [orchestrator] Night Shift cycle completed {"status":"succeeded","stepsRan":["input","scan","plan","fix","verify","summarize","report","final"]}
+[2026-12-23T06:40:08.056Z] [scheduler] Night Shift unattended scheduler started {"intervalMs":900000,"targetRepo":"D:\\nightshift-crew\\sample-target"}
+[2026-12-23T06:40:08.075Z] [orchestrator] Starting new Night Shift cycle {"targetRepo":"D:\\nightshift-crew\\sample-target"}
+[2026-12-23T06:40:08.095Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":0,"next":["scan"]}
+[2026-12-23T06:40:08.102Z] [scanner] Starting SonarQube & repository scan {"targetRepo":"D:\\nightshift-crew\\sample-target"}
+[2026-12-23T06:40:08.418Z] [scanner] Scan complete {"source":"local-static-scan","issueCount":3,"testsPassing":true}
+[2026-12-23T06:40:08.424Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":1,"next":["plan"]}
+[2026-12-23T06:40:08.502Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":2,"next":["fix"]}
+[2026-12-23T06:40:08.505Z] [fixer] Preparing Tirion subagent execution {"issueCount":3,"simulateHang":false}
+[2026-12-23T06:40:09.796Z] [fixer] Tirion execution finished {"status":"failed"}
+[2026-12-23T06:40:09.801Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":3,"next":["verify"]}
+[2026-12-23T06:40:09.803Z] [verifier] Running verification suite {"applied":false}
+[2026-12-23T06:40:10.115Z] [verifier] Verification complete {"testsPassed":true,"qualityGate":"not-configured","remainingIssues":3}
+[2026-12-23T06:40:10.120Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":4,"next":["summarize"]}
+[2026-12-23T06:40:10.132Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":5,"next":["report"]}
+[2026-12-23T06:40:10.145Z] [reporter] Morning report written {"mdPath":"D:\\nightshift-crew\\runs\\morning-report.md","htmlPath":"D:\\nightshift-crew\\runs\\morning-report.html"}
+[2026-12-23T06:40:10.149Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":6,"next":["final"]}
+[2026-12-23T06:40:10.154Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":7,"next":[]}
+[2026-12-23T06:40:10.159Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":7,"next":[]}
+[2026-12-23T06:40:10.162Z] [orchestrator] Night Shift cycle completed {"status":"succeeded","stepsRan":["input","scan","plan","fix","verify","summarize","report","final"]}
+[2026-12-23T06:40:10.164Z] [scheduler] Sleeping until next scheduled shift {"intervalMs":900000}
+[2026-12-23T06:55:10.459Z] [orchestrator] Starting new Night Shift cycle {"targetRepo":"D:\\nightshift-crew\\sample-target"}
+[2026-12-23T06:55:10.508Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":0,"next":["scan"]}
+[2026-12-23T06:55:10.519Z] [scanner] Starting SonarQube & repository scan {"targetRepo":"D:\\nightshift-crew\\sample-target"}
+[2026-12-23T06:55:11.060Z] [scanner] Scan complete {"source":"local-static-scan","issueCount":3,"testsPassing":true}
+[2026-12-23T06:55:11.070Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":1,"next":["plan"]}
+[2026-12-23T06:55:11.136Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":2,"next":["fix"]}
+[2026-12-23T06:55:11.138Z] [fixer] Preparing Tirion subagent execution {"issueCount":3,"simulateHang":false}
+[2026-12-23T06:55:13.686Z] [fixer] Tirion execution finished {"status":"failed"}
+[2026-12-23T06:55:13.694Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":3,"next":["verify"]}
+[2026-12-23T06:55:13.698Z] [verifier] Running verification suite {"applied":false}
+[2026-12-23T06:55:14.070Z] [verifier] Verification complete {"testsPassed":true,"qualityGate":"not-configured","remainingIssues":3}
+[2026-12-23T06:55:14.077Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":4,"next":["summarize"]}
+[2026-12-23T06:55:14.093Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":5,"next":["report"]}
+[2026-12-23T06:55:14.102Z] [reporter] Morning report written {"mdPath":"D:\\nightshift-crew\\runs\\morning-report.md","htmlPath":"D:\\nightshift-crew\\runs\\morning-report.html"}
+[2026-12-23T06:55:14.106Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":6,"next":["final"]}
+[2026-12-23T06:55:14.117Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":7,"next":[]}
+[2026-12-23T06:55:14.122Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":7,"next":[]}
+[2026-12-23T06:55:14.125Z] [orchestrator] Night Shift cycle completed {"status":"succeeded","stepsRan":["input","scan","plan","fix","verify","summarize","report","final"]}
+[2026-12-23T06:55:14.127Z] [scheduler] Sleeping until next scheduled shift {"intervalMs":900000}
+[2026-12-23T07:10:14.347Z] [orchestrator] Starting new Night Shift cycle {"targetRepo":"D:\\nightshift-crew\\sample-target"}
+[2026-12-23T07:10:14.398Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":0,"next":["scan"]}
+[2026-12-23T07:10:14.406Z] [scanner] Starting SonarQube & repository scan {"targetRepo":"D:\\nightshift-crew\\sample-target"}
+[2026-12-23T07:10:15.228Z] [scanner] Scan complete {"source":"local-static-scan","issueCount":3,"testsPassing":true}
+[2026-12-23T07:10:15.242Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":1,"next":["plan"]}
+[2026-12-23T07:10:15.303Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":2,"next":["fix"]}
+[2026-12-23T07:10:15.306Z] [fixer] Preparing Tirion subagent execution {"issueCount":3,"simulateHang":false}
+[2026-12-23T07:10:18.210Z] [fixer] Tirion execution finished {"status":"failed"}
+[2026-12-23T07:10:18.218Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":3,"next":["verify"]}
+[2026-12-23T07:10:18.223Z] [verifier] Running verification suite {"applied":false}
+[2026-12-23T07:10:18.914Z] [verifier] Verification complete {"testsPassed":true,"qualityGate":"not-configured","remainingIssues":3}
+[2026-12-23T07:10:18.924Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":4,"next":["summarize"]}
+[2026-12-23T07:10:18.939Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":5,"next":["report"]}
+[2026-12-23T07:10:18.947Z] [reporter] Morning report written {"mdPath":"D:\\nightshift-crew\\runs\\morning-report.md","htmlPath":"D:\\nightshift-crew\\runs\\morning-report.html"}
+[2026-12-23T07:10:18.957Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":6,"next":["final"]}
+[2026-12-23T07:10:18.981Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":7,"next":[]}
+[2026-12-23T07:10:18.991Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":7,"next":[]}
+[2026-12-23T07:10:18.995Z] [orchestrator] Night Shift cycle completed {"status":"succeeded","stepsRan":["input","scan","plan","fix","verify","summarize","report","final"]}
+[2026-12-23T07:10:18.998Z] [scheduler] Sleeping until next scheduled shift {"intervalMs":900000}
+[2026-12-23T07:25:19.087Z] [orchestrator] Starting new Night Shift cycle {"targetRepo":"D:\\nightshift-crew\\sample-target"}
+[2026-12-23T07:25:19.114Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":0,"next":["scan"]}
+[2026-12-23T07:25:19.120Z] [scanner] Starting SonarQube & repository scan {"targetRepo":"D:\\nightshift-crew\\sample-target"}
+[2026-12-23T07:25:19.831Z] [scanner] Scan complete {"source":"local-static-scan","issueCount":3,"testsPassing":true}
+[2026-12-23T07:25:19.839Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":1,"next":["plan"]}
+[2026-12-23T07:25:19.873Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":2,"next":["fix"]}
+[2026-12-23T07:25:19.876Z] [fixer] Preparing Tirion subagent execution {"issueCount":3,"simulateHang":false}
+[2026-12-23T07:25:22.321Z] [fixer] Tirion execution finished {"status":"failed"}
+[2026-12-23T07:25:22.329Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":3,"next":["verify"]}
+[2026-12-23T07:25:22.332Z] [verifier] Running verification suite {"applied":false}
+[2026-12-23T07:25:22.762Z] [verifier] Verification complete {"testsPassed":true,"qualityGate":"not-configured","remainingIssues":3}
+[2026-12-23T07:25:22.770Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":4,"next":["summarize"]}
+[2026-12-23T07:25:22.782Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":5,"next":["report"]}
+[2026-12-23T07:25:22.788Z] [reporter] Morning report written {"mdPath":"D:\\nightshift-crew\\runs\\morning-report.md","htmlPath":"D:\\nightshift-crew\\runs\\morning-report.html"}
+[2026-12-23T07:25:22.794Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":6,"next":["final"]}
+[2026-12-23T07:25:22.799Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":7,"next":[]}
+[2026-12-23T07:25:22.812Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":7,"next":[]}
+[2026-12-23T07:25:22.814Z] [orchestrator] Night Shift cycle completed {"status":"succeeded","stepsRan":["input","scan","plan","fix","verify","summarize","report","final"]}
+[2026-12-23T07:25:22.816Z] [scheduler] Sleeping until next scheduled shift {"intervalMs":900000}
+[2026-12-23T07:40:22.901Z] [orchestrator] Starting new Night Shift cycle {"targetRepo":"D:\\nightshift-crew\\sample-target"}
+[2026-12-23T07:40:22.959Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":0,"next":["scan"]}
+[2026-12-23T07:40:22.969Z] [scanner] Starting SonarQube & repository scan {"targetRepo":"D:\\nightshift-crew\\sample-target"}
+[2026-12-23T07:40:23.899Z] [scanner] Scan complete {"source":"local-static-scan","issueCount":3,"testsPassing":true}
+[2026-12-23T07:40:23.910Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":1,"next":["plan"]}
+[2026-12-23T07:40:23.957Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":2,"next":["fix"]}
+[2026-12-23T07:40:23.960Z] [fixer] Preparing Tirion subagent execution {"issueCount":3,"simulateHang":false}
+[2026-12-23T07:40:27.576Z] [fixer] Tirion execution finished {"status":"failed"}
+[2026-12-23T07:40:27.582Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":3,"next":["verify"]}
+[2026-12-23T07:40:27.585Z] [verifier] Running verification suite {"applied":false}
+[2026-12-23T07:40:28.062Z] [verifier] Verification complete {"testsPassed":true,"qualityGate":"not-configured","remainingIssues":3}
+[2026-12-23T07:40:28.081Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":4,"next":["summarize"]}
+[2026-12-23T07:40:28.093Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":5,"next":["report"]}
+[2026-12-23T07:40:28.098Z] [reporter] Morning report written {"mdPath":"D:\\nightshift-crew\\runs\\morning-report.md","htmlPath":"D:\\nightshift-crew\\runs\\morning-report.html"}
+[2026-12-23T07:40:28.104Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":6,"next":["final"]}
+[2026-12-23T07:40:28.110Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":7,"next":[]}
+[2026-12-23T07:40:28.115Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":7,"next":[]}
+[2026-12-23T07:40:28.118Z] [orchestrator] Night Shift cycle completed {"status":"succeeded","stepsRan":["input","scan","plan","fix","verify","summarize","report","final"]}
+[2026-12-23T07:40:28.123Z] [scheduler] Sleeping until next scheduled shift {"intervalMs":900000}
+[2026-12-23T08:03:53.290Z] [orchestrator] Starting new Night Shift cycle {"targetRepo":"D:\\nightshift-crew\\sample-target"}
+[2026-12-23T08:03:53.855Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":0,"next":["scan"]}
+[2026-12-23T08:03:54.309Z] [scanner] Starting SonarQube & repository scan {"targetRepo":"D:\\nightshift-crew\\sample-target"}
+[2026-12-23T08:04:01.251Z] [scanner] Scan complete {"source":"local-static-scan","issueCount":3,"testsPassing":true}
+[2026-12-23T08:04:01.305Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":1,"next":["plan"]}
+[2026-12-23T08:04:01.738Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":2,"next":["fix"]}
+[2026-12-23T08:04:01.754Z] [fixer] Preparing Tirion subagent execution {"issueCount":3,"simulateHang":false}
+[2026-12-23T08:04:06.051Z] [fixer] Tirion execution finished {"status":"failed"}
+[2026-12-23T08:04:06.074Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":3,"next":["verify"]}
+[2026-12-23T08:04:06.081Z] [verifier] Running verification suite {"applied":false}
+[2026-12-23T08:04:06.846Z] [verifier] Verification complete {"testsPassed":true,"qualityGate":"not-configured","remainingIssues":3}
+[2026-12-23T08:04:06.854Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":4,"next":["summarize"]}
+[2026-12-23T08:04:06.877Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":5,"next":["report"]}
+[2026-12-23T08:04:06.884Z] [reporter] Morning report written {"mdPath":"D:\\nightshift-crew\\runs\\morning-report.md","htmlPath":"D:\\nightshift-crew\\runs\\morning-report.html"}
+[2026-12-23T08:04:06.893Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":6,"next":["final"]}
+[2026-12-23T08:04:06.904Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":7,"next":[]}
+[2026-12-23T08:04:06.912Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":7,"next":[]}
+[2026-12-23T08:04:06.917Z] [orchestrator] Night Shift cycle completed {"status":"succeeded","stepsRan":["input","scan","plan","fix","verify","summarize","report","final"]}
+[2026-12-23T08:04:06.920Z] [scheduler] Sleeping until next scheduled shift {"intervalMs":900000}
+[2026-12-23T08:19:04.558Z] [orchestrator] Starting new Night Shift cycle {"targetRepo":"D:\\nightshift-crew\\sample-target"}
+[2026-12-23T08:19:04.612Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":0,"next":["scan"]}
+[2026-12-23T08:19:04.617Z] [scanner] Starting SonarQube & repository scan {"targetRepo":"D:\\nightshift-crew\\sample-target"}
+[2026-12-23T08:19:05.278Z] [scanner] Scan complete {"source":"local-static-scan","issueCount":3,"testsPassing":true}
+[2026-12-23T08:19:05.297Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":1,"next":["plan"]}
+[2026-12-23T08:19:05.359Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":2,"next":["fix"]}
+[2026-12-23T08:19:05.388Z] [fixer] Preparing Tirion subagent execution {"issueCount":3,"simulateHang":false}
+[2026-12-23T08:19:08.089Z] [fixer] Tirion execution finished {"status":"failed"}
+[2026-12-23T08:19:08.098Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":3,"next":["verify"]}
+[2026-12-23T08:19:08.101Z] [verifier] Running verification suite {"applied":false}
+[2026-12-23T08:19:08.607Z] [verifier] Verification complete {"testsPassed":true,"qualityGate":"not-configured","remainingIssues":3}
+[2026-12-23T08:19:08.614Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":4,"next":["summarize"]}
+[2026-12-23T08:19:08.637Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":5,"next":["report"]}
+[2026-12-23T08:19:08.645Z] [reporter] Morning report written {"mdPath":"D:\\nightshift-crew\\runs\\morning-report.md","htmlPath":"D:\\nightshift-crew\\runs\\morning-report.html"}
+[2026-12-23T08:19:08.653Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":6,"next":["final"]}
+[2026-12-23T08:19:08.660Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":7,"next":[]}
+[2026-12-23T08:19:08.667Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":7,"next":[]}
+[2026-12-23T08:19:08.671Z] [orchestrator] Night Shift cycle completed {"status":"succeeded","stepsRan":["input","scan","plan","fix","verify","summarize","report","final"]}
+[2026-12-23T08:19:08.672Z] [scheduler] Sleeping until next scheduled shift {"intervalMs":900000}
+[2026-12-23T08:34:09.017Z] [orchestrator] Starting new Night Shift cycle {"targetRepo":"D:\\nightshift-crew\\sample-target"}
+[2026-12-23T08:34:09.266Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":0,"next":["scan"]}
+[2026-12-23T08:34:09.285Z] [scanner] Starting SonarQube & repository scan {"targetRepo":"D:\\nightshift-crew\\sample-target"}
+[2026-12-23T08:34:13.353Z] [scanner] Scan complete {"source":"local-static-scan","issueCount":3,"testsPassing":true}
+[2026-12-23T08:34:13.492Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":1,"next":["plan"]}
+[2026-12-23T08:34:13.584Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":2,"next":["fix"]}
+[2026-12-23T08:34:13.601Z] [fixer] Preparing Tirion subagent execution {"issueCount":3,"simulateHang":false}
+[2026-12-23T08:34:27.825Z] [fixer] Tirion execution finished {"status":"failed"}
+[2026-12-23T08:34:27.852Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":3,"next":["verify"]}
+[2026-12-23T08:34:27.872Z] [verifier] Running verification suite {"applied":false}
+[2026-12-23T08:34:30.981Z] [verifier] Verification complete {"testsPassed":true,"qualityGate":"not-configured","remainingIssues":3}
+[2026-12-23T08:34:30.998Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":4,"next":["summarize"]}
+[2026-12-23T08:34:31.053Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":5,"next":["report"]}
+[2026-12-23T08:34:31.101Z] [reporter] Morning report written {"mdPath":"D:\\nightshift-crew\\runs\\morning-report.md","htmlPath":"D:\\nightshift-crew\\runs\\morning-report.html"}
+[2026-12-23T08:34:31.145Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":6,"next":["final"]}
+[2026-12-23T08:34:31.159Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":7,"next":[]}
+[2026-12-23T08:34:31.170Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":7,"next":[]}
+[2026-12-23T08:34:31.176Z] [orchestrator] Night Shift cycle completed {"status":"succeeded","stepsRan":["input","scan","plan","fix","verify","summarize","report","final"]}
+[2026-12-23T08:34:31.183Z] [scheduler] Sleeping until next scheduled shift {"intervalMs":900000}
+[2026-12-23T08:49:31.230Z] [orchestrator] Starting new Night Shift cycle {"targetRepo":"D:\\nightshift-crew\\sample-target"}
+[2026-12-23T08:49:31.247Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":0,"next":["scan"]}
+[2026-12-23T08:49:31.250Z] [scanner] Starting SonarQube & repository scan {"targetRepo":"D:\\nightshift-crew\\sample-target"}
+[2026-12-23T08:49:31.699Z] [scanner] Scan complete {"source":"local-static-scan","issueCount":3,"testsPassing":true}
+[2026-12-23T08:49:31.706Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":1,"next":["plan"]}
+[2026-12-23T08:49:31.723Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":2,"next":["fix"]}
+[2026-12-23T08:49:31.730Z] [fixer] Preparing Tirion subagent execution {"issueCount":3,"simulateHang":false}
+[2026-12-23T08:49:33.590Z] [fixer] Tirion execution finished {"status":"failed"}
+[2026-12-23T08:49:33.595Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":3,"next":["verify"]}
+[2026-12-23T08:49:33.598Z] [verifier] Running verification suite {"applied":false}
+[2026-12-23T08:49:33.920Z] [verifier] Verification complete {"testsPassed":true,"qualityGate":"not-configured","remainingIssues":3}
+[2026-12-23T08:49:33.925Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":4,"next":["summarize"]}
+[2026-12-23T08:49:33.935Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":5,"next":["report"]}
+[2026-12-23T08:49:33.940Z] [reporter] Morning report written {"mdPath":"D:\\nightshift-crew\\runs\\morning-report.md","htmlPath":"D:\\nightshift-crew\\runs\\morning-report.html"}
+[2026-12-23T08:49:33.945Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":6,"next":["final"]}
+[2026-12-23T08:49:33.951Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":7,"next":[]}
+[2026-12-23T08:49:33.957Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":7,"next":[]}
+[2026-12-23T08:49:33.960Z] [orchestrator] Night Shift cycle completed {"status":"succeeded","stepsRan":["input","scan","plan","fix","verify","summarize","report","final"]}
+[2026-12-23T08:49:33.961Z] [scheduler] Sleeping until next scheduled shift {"intervalMs":900000}
+[2026-12-23T09:04:33.990Z] [orchestrator] Starting new Night Shift cycle {"targetRepo":"D:\\nightshift-crew\\sample-target"}
+[2026-12-23T09:04:34.002Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":0,"next":["scan"]}
+[2026-12-23T09:04:34.006Z] [scanner] Starting SonarQube & repository scan {"targetRepo":"D:\\nightshift-crew\\sample-target"}
+[2026-12-23T09:04:34.316Z] [scanner] Scan complete {"source":"local-static-scan","issueCount":3,"testsPassing":true}
+[2026-12-23T09:04:34.321Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":1,"next":["plan"]}
+[2026-12-23T09:04:34.337Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":2,"next":["fix"]}
+[2026-12-23T09:04:34.343Z] [fixer] Preparing Tirion subagent execution {"issueCount":3,"simulateHang":false}
+[2026-12-23T09:04:35.624Z] [fixer] Tirion execution finished {"status":"failed"}
+[2026-12-23T09:04:35.628Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":3,"next":["verify"]}
+[2026-12-23T09:04:35.631Z] [verifier] Running verification suite {"applied":false}
+[2026-12-23T09:04:35.956Z] [verifier] Verification complete {"testsPassed":true,"qualityGate":"not-configured","remainingIssues":3}
+[2026-12-23T09:04:35.961Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":4,"next":["summarize"]}
+[2026-12-23T09:04:35.974Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":5,"next":["report"]}
+[2026-12-23T09:04:35.979Z] [reporter] Morning report written {"mdPath":"D:\\nightshift-crew\\runs\\morning-report.md","htmlPath":"D:\\nightshift-crew\\runs\\morning-report.html"}
+[2026-12-23T09:04:35.985Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":6,"next":["final"]}
+[2026-12-23T09:04:35.990Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":7,"next":[]}
+[2026-12-23T09:04:35.995Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":7,"next":[]}
+[2026-12-23T09:04:35.998Z] [orchestrator] Night Shift cycle completed {"status":"succeeded","stepsRan":["input","scan","plan","fix","verify","summarize","report","final"]}
+[2026-12-23T09:04:35.999Z] [scheduler] Sleeping until next scheduled shift {"intervalMs":900000}
+[2026-12-23T09:19:36.074Z] [orchestrator] Starting new Night Shift cycle {"targetRepo":"D:\\nightshift-crew\\sample-target"}
+[2026-12-23T09:19:36.100Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":0,"next":["scan"]}
+[2026-12-23T09:19:36.107Z] [scanner] Starting SonarQube & repository scan {"targetRepo":"D:\\nightshift-crew\\sample-target"}
+[2026-12-23T09:19:36.625Z] [scanner] Scan complete {"source":"local-static-scan","issueCount":3,"testsPassing":true}
+[2026-12-23T09:19:36.639Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":1,"next":["plan"]}
+[2026-12-23T09:19:36.675Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":2,"next":["fix"]}
+[2026-12-23T09:19:36.678Z] [fixer] Preparing Tirion subagent execution {"issueCount":3,"simulateHang":false}
+[2026-12-23T09:19:38.458Z] [fixer] Tirion execution finished {"status":"failed"}
+[2026-12-23T09:19:38.465Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":3,"next":["verify"]}
+[2026-12-23T09:19:38.467Z] [verifier] Running verification suite {"applied":false}
+[2026-12-23T09:19:38.876Z] [verifier] Verification complete {"testsPassed":true,"qualityGate":"not-configured","remainingIssues":3}
+[2026-12-23T09:19:38.882Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":4,"next":["summarize"]}
+[2026-12-23T09:19:38.900Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":5,"next":["report"]}
+[2026-12-23T09:19:38.906Z] [reporter] Morning report written {"mdPath":"D:\\nightshift-crew\\runs\\morning-report.md","htmlPath":"D:\\nightshift-crew\\runs\\morning-report.html"}
+[2026-12-23T09:19:38.910Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":6,"next":["final"]}
+[2026-12-23T09:19:38.914Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":7,"next":[]}
+[2026-12-23T09:19:38.918Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":7,"next":[]}
+[2026-12-23T09:19:38.920Z] [orchestrator] Night Shift cycle completed {"status":"succeeded","stepsRan":["input","scan","plan","fix","verify","summarize","report","final"]}
+[2026-12-23T09:19:38.921Z] [scheduler] Sleeping until next scheduled shift {"intervalMs":900000}
+[2026-12-23T09:34:38.955Z] [orchestrator] Starting new Night Shift cycle {"targetRepo":"D:\\nightshift-crew\\sample-target"}
+[2026-12-23T09:34:38.968Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":0,"next":["scan"]}
+[2026-12-23T09:34:38.971Z] [scanner] Starting SonarQube & repository scan {"targetRepo":"D:\\nightshift-crew\\sample-target"}
+[2026-12-23T09:34:39.300Z] [scanner] Scan complete {"source":"local-static-scan","issueCount":3,"testsPassing":true}
+[2026-12-23T09:34:39.306Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":1,"next":["plan"]}
+[2026-12-23T09:34:39.337Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":2,"next":["fix"]}
+[2026-12-23T09:34:39.348Z] [fixer] Preparing Tirion subagent execution {"issueCount":3,"simulateHang":false}
+[2026-12-23T09:34:40.674Z] [fixer] Tirion execution finished {"status":"failed"}
+[2026-12-23T09:34:40.679Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":3,"next":["verify"]}
+[2026-12-23T09:34:40.682Z] [verifier] Running verification suite {"applied":false}
+[2026-12-23T09:34:41.021Z] [verifier] Verification complete {"testsPassed":true,"qualityGate":"not-configured","remainingIssues":3}
+[2026-12-23T09:34:41.026Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":4,"next":["summarize"]}
+[2026-12-23T09:34:41.042Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":5,"next":["report"]}
+[2026-12-23T09:34:41.046Z] [reporter] Morning report written {"mdPath":"D:\\nightshift-crew\\runs\\morning-report.md","htmlPath":"D:\\nightshift-crew\\runs\\morning-report.html"}
+[2026-12-23T09:34:41.050Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":6,"next":["final"]}
+[2026-12-23T09:34:41.054Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":7,"next":[]}
+[2026-12-23T09:34:41.058Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":7,"next":[]}
+[2026-12-23T09:34:41.060Z] [orchestrator] Night Shift cycle completed {"status":"succeeded","stepsRan":["input","scan","plan","fix","verify","summarize","report","final"]}
+[2026-12-23T09:34:41.061Z] [scheduler] Sleeping until next scheduled shift {"intervalMs":900000}
+[2026-12-23T09:49:41.100Z] [orchestrator] Starting new Night Shift cycle {"targetRepo":"D:\\nightshift-crew\\sample-target"}
+[2026-12-23T09:49:41.114Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":0,"next":["scan"]}
+[2026-12-23T09:49:41.118Z] [scanner] Starting SonarQube & repository scan {"targetRepo":"D:\\nightshift-crew\\sample-target"}
+[2026-12-23T09:49:41.435Z] [scanner] Scan complete {"source":"local-static-scan","issueCount":3,"testsPassing":true}
+[2026-12-23T09:49:41.441Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":1,"next":["plan"]}
+[2026-12-23T09:49:41.466Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":2,"next":["fix"]}
+[2026-12-23T09:49:41.467Z] [fixer] Preparing Tirion subagent execution {"issueCount":3,"simulateHang":false}
+[2026-12-23T09:49:42.804Z] [fixer] Tirion execution finished {"status":"failed"}
+[2026-12-23T09:49:42.809Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":3,"next":["verify"]}
+[2026-12-23T09:49:42.812Z] [verifier] Running verification suite {"applied":false}
+[2026-12-23T09:49:43.157Z] [verifier] Verification complete {"testsPassed":true,"qualityGate":"not-configured","remainingIssues":3}
+[2026-12-23T09:49:43.165Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":4,"next":["summarize"]}
+[2026-12-23T09:49:43.178Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":5,"next":["report"]}
+[2026-12-23T09:49:43.183Z] [reporter] Morning report written {"mdPath":"D:\\nightshift-crew\\runs\\morning-report.md","htmlPath":"D:\\nightshift-crew\\runs\\morning-report.html"}
+[2026-12-23T09:49:43.188Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":6,"next":["final"]}
+[2026-12-23T09:49:43.193Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":7,"next":[]}
+[2026-12-23T09:49:43.197Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":7,"next":[]}
+[2026-12-23T09:49:43.200Z] [orchestrator] Night Shift cycle completed {"status":"succeeded","stepsRan":["input","scan","plan","fix","verify","summarize","report","final"]}
+[2026-12-23T09:49:43.201Z] [scheduler] Sleeping until next scheduled shift {"intervalMs":900000}
+[2026-12-23T10:04:43.237Z] [orchestrator] Starting new Night Shift cycle {"targetRepo":"D:\\nightshift-crew\\sample-target"}
+[2026-12-23T10:04:43.252Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":0,"next":["scan"]}
+[2026-12-23T10:04:43.255Z] [scanner] Starting SonarQube & repository scan {"targetRepo":"D:\\nightshift-crew\\sample-target"}
+[2026-12-23T10:04:43.693Z] [scanner] Scan complete {"source":"local-static-scan","issueCount":3,"testsPassing":true}
+[2026-12-23T10:04:43.700Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":1,"next":["plan"]}
+[2026-12-23T10:04:43.718Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":2,"next":["fix"]}
+[2026-12-23T10:04:43.727Z] [fixer] Preparing Tirion subagent execution {"issueCount":3,"simulateHang":false}
+[2026-12-23T10:04:45.271Z] [fixer] Tirion execution finished {"status":"failed"}
+[2026-12-23T10:04:45.276Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":3,"next":["verify"]}
+[2026-12-23T10:04:45.279Z] [verifier] Running verification suite {"applied":false}
+[2026-12-23T10:04:45.630Z] [verifier] Verification complete {"testsPassed":true,"qualityGate":"not-configured","remainingIssues":3}
+[2026-12-23T10:04:45.638Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":4,"next":["summarize"]}
+[2026-12-23T10:04:45.649Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":5,"next":["report"]}
+[2026-12-23T10:04:45.653Z] [reporter] Morning report written {"mdPath":"D:\\nightshift-crew\\runs\\morning-report.md","htmlPath":"D:\\nightshift-crew\\runs\\morning-report.html"}
+[2026-12-23T10:04:45.657Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":6,"next":["final"]}
+[2026-12-23T10:04:45.662Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":7,"next":[]}
+[2026-12-23T10:04:45.666Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":7,"next":[]}
+[2026-12-23T10:04:45.668Z] [orchestrator] Night Shift cycle completed {"status":"succeeded","stepsRan":["input","scan","plan","fix","verify","summarize","report","final"]}
+[2026-12-23T10:04:45.669Z] [scheduler] Sleeping until next scheduled shift {"intervalMs":900000}
+[2026-12-23T10:19:45.700Z] [orchestrator] Starting new Night Shift cycle {"targetRepo":"D:\\nightshift-crew\\sample-target"}
+[2026-12-23T10:19:45.714Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":0,"next":["scan"]}
+[2026-12-23T10:19:45.717Z] [scanner] Starting SonarQube & repository scan {"targetRepo":"D:\\nightshift-crew\\sample-target"}
+[2026-12-23T10:19:46.034Z] [scanner] Scan complete {"source":"local-static-scan","issueCount":3,"testsPassing":true}
+[2026-12-23T10:19:46.043Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":1,"next":["plan"]}
+[2026-12-23T10:19:46.059Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":2,"next":["fix"]}
+[2026-12-23T10:19:46.062Z] [fixer] Preparing Tirion subagent execution {"issueCount":3,"simulateHang":false}
+[2026-12-23T10:19:47.362Z] [fixer] Tirion execution finished {"status":"failed"}
+[2026-12-23T10:19:47.368Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":3,"next":["verify"]}
+[2026-12-23T10:19:47.371Z] [verifier] Running verification suite {"applied":false}
+[2026-12-23T10:19:47.725Z] [verifier] Verification complete {"testsPassed":true,"qualityGate":"not-configured","remainingIssues":3}
+[2026-12-23T10:19:47.731Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":4,"next":["summarize"]}
+[2026-12-23T10:19:47.741Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":5,"next":["report"]}
+[2026-12-23T10:19:47.745Z] [reporter] Morning report written {"mdPath":"D:\\nightshift-crew\\runs\\morning-report.md","htmlPath":"D:\\nightshift-crew\\runs\\morning-report.html"}
+[2026-12-23T10:19:47.750Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":6,"next":["final"]}
+[2026-12-23T10:19:47.755Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":7,"next":[]}
+[2026-12-23T10:19:47.759Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":7,"next":[]}
+[2026-12-23T10:19:47.762Z] [orchestrator] Night Shift cycle completed {"status":"succeeded","stepsRan":["input","scan","plan","fix","verify","summarize","report","final"]}
+[2026-12-23T10:19:47.763Z] [scheduler] Sleeping until next scheduled shift {"intervalMs":900000}
+[2026-12-23T10:34:47.837Z] [orchestrator] Starting new Night Shift cycle {"targetRepo":"D:\\nightshift-crew\\sample-target"}
+[2026-12-23T10:34:47.868Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":0,"next":["scan"]}
+[2026-12-23T10:34:47.875Z] [scanner] Starting SonarQube & repository scan {"targetRepo":"D:\\nightshift-crew\\sample-target"}
+[2026-12-23T10:34:48.381Z] [scanner] Scan complete {"source":"local-static-scan","issueCount":3,"testsPassing":true}
+[2026-12-23T10:34:48.408Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":1,"next":["plan"]}
+[2026-12-23T10:34:48.430Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":2,"next":["fix"]}
+[2026-12-23T10:34:48.432Z] [fixer] Preparing Tirion subagent execution {"issueCount":3,"simulateHang":false}
+[2026-12-23T10:34:50.412Z] [fixer] Tirion execution finished {"status":"failed"}
+[2026-12-23T10:34:50.417Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":3,"next":["verify"]}
+[2026-12-23T10:34:50.421Z] [verifier] Running verification suite {"applied":false}
+[2026-12-23T10:34:50.803Z] [verifier] Verification complete {"testsPassed":true,"qualityGate":"not-configured","remainingIssues":3}
+[2026-12-23T10:34:50.808Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":4,"next":["summarize"]}
+[2026-12-23T10:34:50.815Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":5,"next":["report"]}
+[2026-12-23T10:34:50.824Z] [reporter] Morning report written {"mdPath":"D:\\nightshift-crew\\runs\\morning-report.md","htmlPath":"D:\\nightshift-crew\\runs\\morning-report.html"}
+[2026-12-23T10:34:50.829Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":6,"next":["final"]}
+[2026-12-23T10:34:50.833Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":7,"next":[]}
+[2026-12-23T10:34:50.838Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":7,"next":[]}
+[2026-12-23T10:34:50.841Z] [orchestrator] Night Shift cycle completed {"status":"succeeded","stepsRan":["input","scan","plan","fix","verify","summarize","report","final"]}
+[2026-12-23T10:34:50.842Z] [scheduler] Sleeping until next scheduled shift {"intervalMs":900000}
+[2026-12-23T10:49:50.980Z] [orchestrator] Starting new Night Shift cycle {"targetRepo":"D:\\nightshift-crew\\sample-target"}
+[2026-12-23T10:49:51.028Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":0,"next":["scan"]}
+[2026-12-23T10:49:51.034Z] [scanner] Starting SonarQube & repository scan {"targetRepo":"D:\\nightshift-crew\\sample-target"}
+[2026-12-23T10:49:52.222Z] [scanner] Scan complete {"source":"local-static-scan","issueCount":3,"testsPassing":true}
+[2026-12-23T10:49:52.338Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":1,"next":["plan"]}
+[2026-12-23T10:49:52.634Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":2,"next":["fix"]}
+[2026-12-23T10:49:52.640Z] [fixer] Preparing Tirion subagent execution {"issueCount":3,"simulateHang":false}
+[2026-12-23T10:49:57.892Z] [fixer] Tirion execution finished {"status":"failed"}
+[2026-12-23T10:49:57.923Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":3,"next":["verify"]}
+[2026-12-23T10:49:57.930Z] [verifier] Running verification suite {"applied":false}
+[2026-12-23T10:49:58.767Z] [verifier] Verification complete {"testsPassed":true,"qualityGate":"not-configured","remainingIssues":3}
+[2026-12-23T10:49:58.774Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":4,"next":["summarize"]}
+[2026-12-23T10:49:58.791Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":5,"next":["report"]}
+[2026-12-23T10:49:58.799Z] [reporter] Morning report written {"mdPath":"D:\\nightshift-crew\\runs\\morning-report.md","htmlPath":"D:\\nightshift-crew\\runs\\morning-report.html"}
+[2026-12-23T10:49:58.819Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":6,"next":["final"]}
+[2026-12-23T10:49:58.824Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":7,"next":[]}
+[2026-12-23T10:49:58.834Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":7,"next":[]}
+[2026-12-23T10:49:58.839Z] [orchestrator] Night Shift cycle completed {"status":"succeeded","stepsRan":["input","scan","plan","fix","verify","summarize","report","final"]}
+[2026-12-23T10:49:58.841Z] [scheduler] Sleeping until next scheduled shift {"intervalMs":900000}
+[2026-12-23T11:04:58.898Z] [orchestrator] Starting new Night Shift cycle {"targetRepo":"D:\\nightshift-crew\\sample-target"}
+[2026-12-23T11:04:58.920Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":0,"next":["scan"]}
+[2026-12-23T11:04:58.925Z] [scanner] Starting SonarQube & repository scan {"targetRepo":"D:\\nightshift-crew\\sample-target"}
+[2026-12-23T11:04:59.435Z] [scanner] Scan complete {"source":"local-static-scan","issueCount":3,"testsPassing":true}
+[2026-12-23T11:04:59.442Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":1,"next":["plan"]}
+[2026-12-23T11:04:59.471Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":2,"next":["fix"]}
+[2026-12-23T11:04:59.473Z] [fixer] Preparing Tirion subagent execution {"issueCount":3,"simulateHang":false}
+[2026-12-23T11:05:02.304Z] [fixer] Tirion execution finished {"status":"failed"}
+[2026-12-23T11:05:02.346Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":3,"next":["verify"]}
+[2026-12-23T11:05:02.377Z] [verifier] Running verification suite {"applied":false}
+[2026-12-23T11:05:03.847Z] [verifier] Verification complete {"testsPassed":true,"qualityGate":"not-configured","remainingIssues":3}
+[2026-12-23T11:05:03.853Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":4,"next":["summarize"]}
+[2026-12-23T11:05:03.870Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":5,"next":["report"]}
+[2026-12-23T11:05:03.878Z] [reporter] Morning report written {"mdPath":"D:\\nightshift-crew\\runs\\morning-report.md","htmlPath":"D:\\nightshift-crew\\runs\\morning-report.html"}
+[2026-12-23T11:05:03.883Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":6,"next":["final"]}
+[2026-12-23T11:05:03.896Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":7,"next":[]}
+[2026-12-23T11:05:03.901Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":7,"next":[]}
+[2026-12-23T11:05:03.911Z] [orchestrator] Night Shift cycle completed {"status":"succeeded","stepsRan":["input","scan","plan","fix","verify","summarize","report","final"]}
+[2026-12-23T11:05:03.912Z] [scheduler] Sleeping until next scheduled shift {"intervalMs":900000}
+[2026-12-23T11:20:04.267Z] [orchestrator] Starting new Night Shift cycle {"targetRepo":"D:\\nightshift-crew\\sample-target"}
+[2026-12-23T11:20:04.324Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":0,"next":["scan"]}
+[2026-12-23T11:20:04.338Z] [scanner] Starting SonarQube & repository scan {"targetRepo":"D:\\nightshift-crew\\sample-target"}
+[2026-12-23T11:20:04.829Z] [scanner] Scan complete {"source":"local-static-scan","issueCount":3,"testsPassing":true}
+[2026-12-23T11:20:04.839Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":1,"next":["plan"]}
+[2026-12-23T11:20:04.880Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":2,"next":["fix"]}
+[2026-12-23T11:20:04.899Z] [fixer] Preparing Tirion subagent execution {"issueCount":3,"simulateHang":false}
+[2026-12-23T11:20:09.279Z] [fixer] Tirion execution finished {"status":"failed"}
+[2026-12-23T11:20:09.376Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":3,"next":["verify"]}
+[2026-12-23T11:20:09.380Z] [verifier] Running verification suite {"applied":false}
+[2026-12-23T11:20:10.210Z] [verifier] Verification complete {"testsPassed":true,"qualityGate":"not-configured","remainingIssues":3}
+[2026-12-23T11:20:10.222Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":4,"next":["summarize"]}
+[2026-12-23T11:20:10.236Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":5,"next":["report"]}
+[2026-12-23T11:20:10.245Z] [reporter] Morning report written {"mdPath":"D:\\nightshift-crew\\runs\\morning-report.md","htmlPath":"D:\\nightshift-crew\\runs\\morning-report.html"}
+[2026-12-23T11:20:10.252Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":6,"next":["final"]}
+[2026-12-23T11:20:10.258Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":7,"next":[]}
+[2026-12-23T11:20:10.264Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":7,"next":[]}
+[2026-12-23T11:20:10.276Z] [orchestrator] Night Shift cycle completed {"status":"succeeded","stepsRan":["input","scan","plan","fix","verify","summarize","report","final"]}
+[2026-12-23T11:20:10.278Z] [scheduler] Sleeping until next scheduled shift {"intervalMs":900000}
+[2026-12-23T11:35:10.310Z] [orchestrator] Starting new Night Shift cycle {"targetRepo":"D:\\nightshift-crew\\sample-target"}
+[2026-12-23T11:35:10.327Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":0,"next":["scan"]}
+[2026-12-23T11:35:10.338Z] [scanner] Starting SonarQube & repository scan {"targetRepo":"D:\\nightshift-crew\\sample-target"}
+[2026-12-23T11:35:10.781Z] [scanner] Scan complete {"source":"local-static-scan","issueCount":3,"testsPassing":true}
+[2026-12-23T11:35:10.790Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":1,"next":["plan"]}
+[2026-12-23T11:35:10.807Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":2,"next":["fix"]}
+[2026-12-23T11:35:10.809Z] [fixer] Preparing Tirion subagent execution {"issueCount":3,"simulateHang":false}
+[2026-12-23T11:35:12.479Z] [fixer] Tirion execution finished {"status":"failed"}
+[2026-12-23T11:35:12.484Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":3,"next":["verify"]}
+[2026-12-23T11:35:12.486Z] [verifier] Running verification suite {"applied":false}
+[2026-12-23T11:35:12.830Z] [verifier] Verification complete {"testsPassed":true,"qualityGate":"not-configured","remainingIssues":3}
+[2026-12-23T11:35:12.835Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":4,"next":["summarize"]}
+[2026-12-23T11:35:12.846Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":5,"next":["report"]}
+[2026-12-23T11:35:12.850Z] [reporter] Morning report written {"mdPath":"D:\\nightshift-crew\\runs\\morning-report.md","htmlPath":"D:\\nightshift-crew\\runs\\morning-report.html"}
+[2026-12-23T11:35:12.855Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":6,"next":["final"]}
+[2026-12-23T11:35:12.860Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":7,"next":[]}
+[2026-12-23T11:35:12.864Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":7,"next":[]}
+[2026-12-23T11:35:12.867Z] [orchestrator] Night Shift cycle completed {"status":"succeeded","stepsRan":["input","scan","plan","fix","verify","summarize","report","final"]}
+[2026-12-23T11:35:12.869Z] [scheduler] Sleeping until next scheduled shift {"intervalMs":900000}
+[2026-12-23T11:50:12.903Z] [orchestrator] Starting new Night Shift cycle {"targetRepo":"D:\\nightshift-crew\\sample-target"}
+[2026-12-23T11:50:12.929Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":0,"next":["scan"]}
+[2026-12-23T11:50:12.934Z] [scanner] Starting SonarQube & repository scan {"targetRepo":"D:\\nightshift-crew\\sample-target"}
+[2026-12-23T11:50:13.457Z] [scanner] Scan complete {"source":"local-static-scan","issueCount":3,"testsPassing":true}
+[2026-12-23T11:50:13.466Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":1,"next":["plan"]}
+[2026-12-23T11:50:13.485Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":2,"next":["fix"]}
+[2026-12-23T11:50:13.487Z] [fixer] Preparing Tirion subagent execution {"issueCount":3,"simulateHang":false}
+[2026-12-23T11:50:15.332Z] [fixer] Tirion execution finished {"status":"failed"}
+[2026-12-23T11:50:15.338Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":3,"next":["verify"]}
+[2026-12-23T11:50:15.341Z] [verifier] Running verification suite {"applied":false}
+[2026-12-23T11:50:15.686Z] [verifier] Verification complete {"testsPassed":true,"qualityGate":"not-configured","remainingIssues":3}
+[2026-12-23T11:50:15.691Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":4,"next":["summarize"]}
+[2026-12-23T11:50:15.700Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":5,"next":["report"]}
+[2026-12-23T11:50:15.705Z] [reporter] Morning report written {"mdPath":"D:\\nightshift-crew\\runs\\morning-report.md","htmlPath":"D:\\nightshift-crew\\runs\\morning-report.html"}
+[2026-12-23T11:50:15.709Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":6,"next":["final"]}
+[2026-12-23T11:50:15.714Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":7,"next":[]}
+[2026-12-23T11:50:15.718Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":7,"next":[]}
+[2026-12-23T11:50:15.720Z] [orchestrator] Night Shift cycle completed {"status":"succeeded","stepsRan":["input","scan","plan","fix","verify","summarize","report","final"]}
+[2026-12-23T11:50:15.722Z] [scheduler] Sleeping until next scheduled shift {"intervalMs":900000}
+[2026-12-23T12:05:15.773Z] [orchestrator] Starting new Night Shift cycle {"targetRepo":"D:\\nightshift-crew\\sample-target"}
+[2026-12-23T12:05:15.802Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":0,"next":["scan"]}
+[2026-12-23T12:05:15.808Z] [scanner] Starting SonarQube & repository scan {"targetRepo":"D:\\nightshift-crew\\sample-target"}
+[2026-12-23T12:05:16.365Z] [scanner] Scan complete {"source":"local-static-scan","issueCount":3,"testsPassing":true}
+[2026-12-23T12:05:16.378Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":1,"next":["plan"]}
+[2026-12-23T12:05:16.399Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":2,"next":["fix"]}
+[2026-12-23T12:05:16.400Z] [fixer] Preparing Tirion subagent execution {"issueCount":3,"simulateHang":false}
+[2026-12-23T12:05:21.346Z] [fixer] Tirion execution finished {"status":"failed"}
+[2026-12-23T12:05:21.351Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":3,"next":["verify"]}
+[2026-12-23T12:05:21.354Z] [verifier] Running verification suite {"applied":false}
+[2026-12-23T12:05:21.739Z] [verifier] Verification complete {"testsPassed":true,"qualityGate":"not-configured","remainingIssues":3}
+[2026-12-23T12:05:21.745Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":4,"next":["summarize"]}
+[2026-12-23T12:05:21.755Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":5,"next":["report"]}
+[2026-12-23T12:05:21.759Z] [reporter] Morning report written {"mdPath":"D:\\nightshift-crew\\runs\\morning-report.md","htmlPath":"D:\\nightshift-crew\\runs\\morning-report.html"}
+[2026-12-23T12:05:21.764Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":6,"next":["final"]}
+[2026-12-23T12:05:21.769Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":7,"next":[]}
+[2026-12-23T12:05:21.775Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":7,"next":[]}
+[2026-12-23T12:05:21.778Z] [orchestrator] Night Shift cycle completed {"status":"succeeded","stepsRan":["input","scan","plan","fix","verify","summarize","report","final"]}
+[2026-12-23T12:05:21.779Z] [scheduler] Sleeping until next scheduled shift {"intervalMs":900000}
+[2026-12-23T12:20:22.028Z] [orchestrator] Starting new Night Shift cycle {"targetRepo":"D:\\nightshift-crew\\sample-target"}
+[2026-12-23T12:20:22.210Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":0,"next":["scan"]}
+[2026-12-23T12:20:22.237Z] [scanner] Starting SonarQube & repository scan {"targetRepo":"D:\\nightshift-crew\\sample-target"}
+[2026-12-23T12:20:24.074Z] [scanner] Scan complete {"source":"local-static-scan","issueCount":3,"testsPassing":true}
+[2026-12-23T12:20:24.098Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":1,"next":["plan"]}
+[2026-12-23T12:20:24.607Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":2,"next":["fix"]}
+[2026-12-23T12:20:24.704Z] [fixer] Preparing Tirion subagent execution {"issueCount":3,"simulateHang":false}
+[2026-12-23T12:20:32.714Z] [fixer] Tirion execution finished {"status":"failed"}
+[2026-12-23T12:20:32.736Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":3,"next":["verify"]}
+[2026-12-23T12:20:32.769Z] [verifier] Running verification suite {"applied":false}
+[2026-12-23T12:20:33.835Z] [verifier] Verification complete {"testsPassed":true,"qualityGate":"not-configured","remainingIssues":3}
+[2026-12-23T12:20:33.850Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":4,"next":["summarize"]}
+[2026-12-23T12:20:33.868Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":5,"next":["report"]}
+[2026-12-23T12:20:33.877Z] [reporter] Morning report written {"mdPath":"D:\\nightshift-crew\\runs\\morning-report.md","htmlPath":"D:\\nightshift-crew\\runs\\morning-report.html"}
+[2026-12-23T12:20:33.884Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":6,"next":["final"]}
+[2026-12-23T12:20:33.893Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":7,"next":[]}
+[2026-12-23T12:20:33.900Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":7,"next":[]}
+[2026-12-23T12:20:33.910Z] [orchestrator] Night Shift cycle completed {"status":"succeeded","stepsRan":["input","scan","plan","fix","verify","summarize","report","final"]}
+[2026-12-23T12:20:33.912Z] [scheduler] Sleeping until next scheduled shift {"intervalMs":900000}
+[2026-12-23T12:35:34.086Z] [orchestrator] Starting new Night Shift cycle {"targetRepo":"D:\\nightshift-crew\\sample-target"}
+[2026-12-23T12:35:34.282Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":0,"next":["scan"]}
+[2026-12-23T12:35:34.329Z] [scanner] Starting SonarQube & repository scan {"targetRepo":"D:\\nightshift-crew\\sample-target"}
+[2026-12-23T12:35:38.843Z] [scanner] Scan complete {"source":"local-static-scan","issueCount":3,"testsPassing":true}
+[2026-12-23T12:35:38.869Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":1,"next":["plan"]}
+[2026-12-23T12:35:38.910Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":2,"next":["fix"]}
+[2026-12-23T12:35:38.915Z] [fixer] Preparing Tirion subagent execution {"issueCount":3,"simulateHang":false}
+[2026-12-23T12:35:46.391Z] [fixer] Tirion execution finished {"status":"failed"}
+[2026-12-23T12:35:46.405Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":3,"next":["verify"]}
+[2026-12-23T12:35:46.409Z] [verifier] Running verification suite {"applied":false}
+[2026-12-23T12:35:48.264Z] [verifier] Verification complete {"testsPassed":true,"qualityGate":"not-configured","remainingIssues":3}
+[2026-12-23T12:35:48.272Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":4,"next":["summarize"]}
+[2026-12-23T12:35:48.294Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":5,"next":["report"]}
+[2026-12-23T12:35:48.313Z] [reporter] Morning report written {"mdPath":"D:\\nightshift-crew\\runs\\morning-report.md","htmlPath":"D:\\nightshift-crew\\runs\\morning-report.html"}
+[2026-12-23T12:35:48.321Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":6,"next":["final"]}
+[2026-12-23T12:35:48.347Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":7,"next":[]}
+[2026-12-23T12:35:48.355Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":7,"next":[]}
+[2026-12-23T12:35:48.362Z] [orchestrator] Night Shift cycle completed {"status":"succeeded","stepsRan":["input","scan","plan","fix","verify","summarize","report","final"]}
+[2026-12-23T12:35:48.365Z] [scheduler] Sleeping until next scheduled shift {"intervalMs":900000}
+[2026-12-23T14:41:07.054Z] [orchestrator] Starting new Night Shift cycle {"targetRepo":"D:\\nightshift-crew\\sample-target"}
+[2026-12-23T14:41:10.111Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":0,"next":["scan"]}
+[2026-12-23T14:41:10.349Z] [scanner] Starting SonarQube & repository scan {"targetRepo":"D:\\nightshift-crew\\sample-target"}
+[2026-12-23T14:41:42.466Z] [scanner] Scan complete {"source":"local-static-scan","issueCount":3,"testsPassing":false}
+[2026-12-23T14:41:42.916Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":1,"next":["plan"]}
+[2026-12-23T14:41:43.950Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":2,"next":["fix"]}
+[2026-12-23T14:41:44.044Z] [fixer] Preparing Tirion subagent execution {"issueCount":3,"simulateHang":false}
+[2026-12-23T14:41:48.195Z] [fixer] Tirion execution finished {"status":"failed"}
+[2026-12-23T14:41:48.202Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":3,"next":["verify"]}
+[2026-12-23T14:41:48.210Z] [verifier] Running verification suite {"applied":false}
+[2026-12-23T14:41:49.202Z] [verifier] Verification complete {"testsPassed":true,"qualityGate":"not-configured","remainingIssues":3}
+[2026-12-23T14:41:49.214Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":4,"next":["summarize"]}
+[2026-12-23T14:41:49.232Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":5,"next":["report"]}
+[2026-12-23T14:41:49.255Z] [reporter] Morning report written {"mdPath":"D:\\nightshift-crew\\runs\\morning-report.md","htmlPath":"D:\\nightshift-crew\\runs\\morning-report.html"}
+[2026-12-23T14:41:49.270Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":6,"next":["final"]}
+[2026-12-23T14:41:49.287Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":7,"next":[]}
+[2026-12-23T14:41:49.309Z] [omega:checkpoint] Saved atomic checkpoint {"superstep":7,"next":[]}
+[2026-12-23T14:41:49.317Z] [orchestrator] Night Shift cycle completed {"status":"succeeded","stepsRan":["input","scan","plan","fix","verify","summarize","report","final"]}
+[2026-12-23T14:41:49.321Z] [scheduler] Sleeping until next scheduled shift {"intervalMs":900000}
