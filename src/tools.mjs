@@ -11,6 +11,14 @@ import {
 } from "@future-agi/omega-core";
 import { ensureDir, logLine } from "./logger.mjs";
 
+function runTargetTests(resolvedTarget) {
+  return spawnSync(process.execPath, ["--test"], {
+    cwd: resolvedTarget,
+    encoding: "utf8",
+    timeout: 30_000
+  });
+}
+
 function collectSourceFiles(dir, acc = []) {
   if (!existsSync(dir)) return acc;
   for (const entry of readdirSync(dir, { withFileTypes: true })) {
@@ -102,12 +110,7 @@ export function createNightShiftTools({ runsDir, targetRepo, simulateHang = fals
         issues = scanLocalRepo(resolvedTarget);
       }
 
-      const testRun = spawnSync("npm", ["test"], {
-        cwd: resolvedTarget,
-        shell: true,
-        encoding: "utf8",
-        timeout: 30_000
-      });
+      const testRun = runTargetTests(resolvedTarget);
 
       const result = {
         source,
@@ -192,12 +195,7 @@ export function createNightShiftTools({ runsDir, targetRepo, simulateHang = fals
     inputSchema: { applied: "boolean" },
     execute: async ({ applied }) => {
       logLine(runsDir, "verifier", "Running verification suite", { applied });
-      const testRun = spawnSync("npm", ["test"], {
-        cwd: resolvedTarget,
-        shell: true,
-        encoding: "utf8",
-        timeout: 30_000
-      });
+      const testRun = runTargetTests(resolvedTarget);
 
       let qualityGate = "not-configured";
       const token = process.env.SONAR_TOKEN;
